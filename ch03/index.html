@@ -361,10 +361,32 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
+  <a href="#setting-up-a-transient-simulation" class="md-nav__link">
     <span class="md-ellipsis">
       
-        
+        Setting up a Transient Simulation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#setting-up-an-ac-simulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Setting up an AC Simulation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#running-a-simulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Running a Simulation
       
     </span>
   </a>
@@ -487,10 +509,32 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
+  <a href="#setting-up-a-transient-simulation" class="md-nav__link">
     <span class="md-ellipsis">
       
-        
+        Setting up a Transient Simulation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#setting-up-an-ac-simulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Setting up an AC Simulation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#running-a-simulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Running a Simulation
       
     </span>
   </a>
@@ -515,10 +559,39 @@
 
 
 <h1 id="chapter-3-running-a-schematic">Chapter 3 - Running a Schematic</h1>
-<h2 id="_1"></h2>
-<blockquote>
-<p>Press the green triangle on the toolbar to run the schematic</p>
-</blockquote>
+<h2 id="setting-up-a-transient-simulation">Setting up a Transient Simulation</h2>
+<p>Set up a voltage source.</p>
+<ul>
+<li>Right click on the voltage source to set up basic properties.</li>
+<li>Select Advanced for more of its properties.</li>
+<li>Leaving the Ncycles property blank will result in infinite cycles.</li>
+</ul>
+<p>Click on the Configure Analysis button on the toolbar.
+<img alt="alt text" src="../configure_analysis.png" /> </p>
+<ul>
+<li>Make sure the popup is on the Transient tab</li>
+<li>Set up the transient simulation by inputting the simulation run time.</li>
+</ul>
+<h2 id="setting-up-an-ac-simulation">Setting up an AC Simulation</h2>
+<p>Set up a voltage source.</p>
+<ul>
+<li>Right click on the voltage source to set up basic properties.</li>
+<li>Select Advanced for more of its properties.</li>
+<li>Leaving the Ncycles property blank will result in infinite cycles.</li>
+<li>Specify a value for the AC Amplitude.</li>
+</ul>
+<p>Click on the Configure Analysis button on the toolbar.
+<img alt="alt text" src="../configure_analysis.png" /> </p>
+<ul>
+<li>Make sure the popup is on the AC Analysis tab</li>
+<li>Set up the AC simulation by inputting a value for all the listed properties.</li>
+</ul>
+<h2 id="running-a-simulation">Running a Simulation</h2>
+<p>Press the green triangle on the toolbar to run the schematic.</p>
+<p>Click on a wire or component to graph its voltage/current.</p>
+<p>To create additional plot planes, <span class="keypress">right click</span> on a plot plane, then select add plot plane up/down.</p>
+<p>To move graphs from one plot plane to another, drag the graph's name over to the desired plane.</p>
+<p>If you are running multiple simulation types, you may see multiple simulation directives. The blue ones are commented out, meaning they are not used when the system is run.</p>
 
 
 
