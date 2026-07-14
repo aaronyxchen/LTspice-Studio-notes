@@ -76,7 +76,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#chapter-4-exploring-examples" class="md-skip">
+        <a href="#chapter-4-exploring-externals" class="md-skip">
           Skip to content
         </a>
       
@@ -337,6 +337,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ch04
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -353,6 +371,47 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#using-a-demonstrasion-circuit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using a Demonstrasion Circuit
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#adding-a-third-party-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding a Third-Party Model
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -432,6 +491,36 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#using-a-demonstrasion-circuit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using a Demonstrasion Circuit
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#adding-a-third-party-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding a Third-Party Model
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -447,7 +536,64 @@
 
 
 
-<h1 id="chapter-4-exploring-examples">Chapter 4 - Exploring Examples</h1>
+<h1 id="chapter-4-exploring-externals">Chapter 4 - Exploring Externals</h1>
+<h2 id="using-a-demonstrasion-circuit">Using a Demonstrasion Circuit</h2>
+<ul>
+<li>
+<p>Make sure LTspice is installed and up to date.</p>
+</li>
+<li>
+<p>Go online to find a circuit.</p>
+</li>
+<li>
+<p><a href="https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator/lt-spice-demo-circuits.html" target="_blank">Demo Circuits</a></p>
+</li>
+<li>
+<p>Download desired circuit from the website.</p>
+</li>
+<li>
+<p>Some download links will automatically open LTspice for you (like the circuits from the provided link above).</p>
+</li>
+</ul>
+<p>To open a Demo Circuit manually:</p>
+<ul>
+<li>In LTspice, select File &gt; Open Examples... and choose your downloaded example.</li>
+</ul>
+<h2 id="adding-a-third-party-model">Adding a Third-Party Model</h2>
+<ul>
+<li>Locate the library file for the third-party model you want to download.</li>
+</ul>
+<p>Find the .MODEL statement within the library file. </p>
+<ul>
+<li>
+<p>The first argument of the .MODEL statement is the name of the model.</p>
+</li>
+<li>
+<p>The second argument is the LTspice component the model is meant to define.</p>
+</li>
+</ul>
+<p>To use the model in your simulation:
+* Press <span class="keypress">ctrl + right click</span> on a component that the model is meant to define.</p>
+<ul>
+<li>
+<p>Change the value attribute of the component to the fisrt argument of the .MODEL statement.</p>
+</li>
+<li>
+<p>Click <span class="keypress">Ok</span>.</p>
+</li>
+<li>
+<p>Press <span class="keypress">period</span> and paste .lib and the link of the library file to the SPICE directive section.</p>
+</li>
+<li>
+<p>Alternatively, you can use .inc instead of .lib to copy over the complete library instead of just only the appropriete .MODEL statements, which is what .lib does.</p>
+</li>
+<li>
+<p>After pressing <span class="keypress">period</span>Ok</span>, place the link down onto your schematic.</p>
+</li>
+<li>
+<p>After your first run, you can modify the .lib(or .inc) statement by removing part of the link (from the start to right before the first argument of the .MODEL statement) so that the library file isn't downloaded after every simulation run.</p>
+</li>
+</ul>
 
 
 

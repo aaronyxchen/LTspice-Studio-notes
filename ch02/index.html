@@ -345,10 +345,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#deleting-components-wires-and-labels" class="md-nav__link">
+  <a href="#additional-editing" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Deleting Components, Wires, and Labels
+        Additional Editing
       
     </span>
   </a>
@@ -378,10 +378,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#adjusting-view" class="md-nav__link">
+  <a href="#adjusting-view-on-schematic" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Adjusting View
+        Adjusting View on Schematic
       
     </span>
   </a>
@@ -542,10 +542,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#deleting-components-wires-and-labels" class="md-nav__link">
+  <a href="#additional-editing" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Deleting Components, Wires, and Labels
+        Additional Editing
       
     </span>
   </a>
@@ -575,10 +575,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#adjusting-view" class="md-nav__link">
+  <a href="#adjusting-view-on-schematic" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Adjusting View
+        Adjusting View on Schematic
       
     </span>
   </a>
@@ -604,40 +604,162 @@
 
 <h1 id="chapter-2-creating-a-schematic">Chapter 2 - Creating a Schematic</h1>
 <h2 id="creating-components-wires-and-labels">Creating Components, Wires, and Labels</h2>
-<p>On the toolbar, go to File &gt; New Schematic
-<img alt="alt text" src="../new_schematic.png" /></p>
+<p>On the toolbar, go to File &gt; New Schematic</p>
+<p><img alt="alt text" src="../img/new_schematic.png" width="500" /></p>
 <p>Add components to the schematic by using the toolbar:</p>
 <ul>
-<li>
-<p>To place the component, left click the background while having the component selected.</p>
-<ul>
-<li>Add a voltage source by pressing <span class="keypress">v</span>.</li>
-<li>Add a capacitor by pressing <span class="keypress">c</span>.</li>
-<li>Add a ground by pressing <span class="keypress">g</span>.</li>
-<li>Add a resistor by pressing <span class="keypress">r</span>.</li>
+<li>To place the component, left click the schematic while having the component selected.</li>
 </ul>
-</li>
-<li>
-<p>To rotate a component before placing it down, press <span class="keypress">ctrl + r</span>.</p>
-</li>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th style="text-align: center;">Corresponding key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Voltage Source</td>
+<td style="text-align: center;"><span class="keypress">v</span></td>
+</tr>
+<tr>
+<td>Capacitor</td>
+<td style="text-align: center;"><span class="keypress">c</span></td>
+</tr>
+<tr>
+<td>Ground</td>
+<td style="text-align: center;"><span class="keypress">g</span></td>
+</tr>
+<tr>
+<td>Resistor</td>
+<td style="text-align: center;"><span class="keypress">r</span></td>
+</tr>
+<tr>
+<td>Diode</td>
+<td style="text-align: center;"><span class="keypress">d</span></td>
+</tr>
+<tr>
+<td>Inductor</td>
+<td style="text-align: center;"><span class="keypress">l</span></td>
+</tr>
+<tr>
+<td>Text</td>
+<td style="text-align: center;"><span class="keypress">t</span></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>To rotate a component before placing it down, press <span class="keypress">ctrl + r</span>.</li>
 <li>To mirror a component before placing it down, press <span class="keypress">ctrl + e</span>.</li>
 <li>To unequip a component, press <span class="keypress">esc</span> or <span class="keypress">right click</span> with your mouse.</li>
 </ul>
 <p>Wire up the components by pressing <span class="keypress">w</span> and clicking on a connection point of a component to start your wire. Move your curser either left/right or up/down to extend the wire so that it connects to other connection points components.</p>
 <p>To label nets (such as inputs &amp; outputs), press <span class="keypress">n</span>, enter the desired label, and drag the label to the desired location.</p>
-<h2 id="deleting-components-wires-and-labels">Deleting Components, Wires, and Labels</h2>
-<p>Delete components or wires by pressing <span class="keypress">del</span> or <span class="keypress">backspace</span> and clicking on the object you want to remove.</p>
+<h2 id="additional-editing">Additional Editing</h2>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th style="text-align: center;">Corresponding key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Delete</td>
+<td style="text-align: center;"><span class="keypress">del</span></td>
+</tr>
+<tr>
+<td></td>
+<td style="text-align: center;"><span class="keypress">backspace</span></td>
+</tr>
+<tr>
+<td></td>
+<td style="text-align: center;"><span class="keypress">ctrl + x</span></td>
+</tr>
+<tr>
+<td>Copy</td>
+<td style="text-align: center;"><span class="keypress">ctrl + c</span></td>
+</tr>
+<tr>
+<td>Move</td>
+<td style="text-align: center;"><span class="keypress">m</span></td>
+</tr>
+<tr>
+<td>Stretch</td>
+<td style="text-align: center;"><span class="keypress">s</span></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>To execute one of the functions above, press the corresponding key, then drag and click with your cursor to create a box. The desired function will affect all components, wires, and labels in the box.</li>
+</ul>
 <h2 id="renaming-components">Renaming Components</h2>
 <p><span class="keypress">Right click</span> on the name of the component (V1, V2, R1,C1, etc) to change its name.</p>
 <h2 id="modifying-components">Modifying Components</h2>
 <p><span class="keypress">Right click</span> on the variable of the component (V, R, C, etc) to modify its basic properties.</p>
 <p><span class="keypress">Right click</span> on the component (the actual shape) to modify more of its properties.</p>
-<p>When entering values, use meg for mega, k for thousand, m for milli, and u for micro (case insensitive)</p>
-<h2 id="adjusting-view">Adjusting View</h2>
+<table>
+<thead>
+<tr>
+<th>Units</th>
+<th style="text-align: center;">Corresponding key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tera (10<sup>12</sup>)</td>
+<td style="text-align: center;"><span class="keypress">t</span></td>
+</tr>
+<tr>
+<td>Giga (10<sup>9</sup>)</td>
+<td style="text-align: center;"><span class="keypress">g</span></td>
+</tr>
+<tr>
+<td>Mega (10<sup>6</sup>)</td>
+<td style="text-align: center;"><span class="keypress">meg</span></td>
+</tr>
+<tr>
+<td>Kilo (10<sup>3</sup>)</td>
+<td style="text-align: center;"><span class="keypress">k</span></td>
+</tr>
+<tr>
+<td>Mili (10<sup>-3</sup>)</td>
+<td style="text-align: center;"><span class="keypress">m</span></td>
+</tr>
+<tr>
+<td>Micro (10<sup>-6</sup>)</td>
+<td style="text-align: center;"><span class="keypress">u</span></td>
+</tr>
+<tr>
+<td>Nano (10<sup>-9</sup>)</td>
+<td style="text-align: center;"><span class="keypress">n</span></td>
+</tr>
+<tr>
+<td>Pico (10<sup>-12</sup>)</td>
+<td style="text-align: center;"><span class="keypress">p</span></td>
+</tr>
+<tr>
+<td>Femto (10<sup>-15</sup>)</td>
+<td style="text-align: center;"><span class="keypress">f</span></td>
+</tr>
+<tr>
+<td>π</td>
+<td style="text-align: center;"><span class="keypress">pi</span></td>
+</tr>
+<tr>
+<td>Euler's number</td>
+<td style="text-align: center;"><span class="keypress">e</span></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>(Case insensitive)</li>
+</ul>
+<h2 id="adjusting-view-on-schematic">Adjusting View on Schematic</h2>
 <p>Move the viewing point by holding <span class="keypress">left click</span> and dragging.</p>
 <p>Zoom in or out by using the <span class="keypress">scroll wheel</span> or pressing the </p>
-<p>Zoom buttons on the toolbar.
-<img alt="alt text" src="../zoom.png" /></p>
+<p>Zoom buttons on the toolbar.</p>
+<p><img alt="alt text" src="../img/zoom.png" /></p>
 
 
 

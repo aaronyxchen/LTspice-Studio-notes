@@ -55,3 +55,7 @@ img {
 .keypress {
     color: #d4362b;
 }
+
+.fw-bold {
+    font-weight: bold;
+}
