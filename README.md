@@ -1,1 +1,1 @@
-# LTspice-Studio-notes
+# LTspice Studio

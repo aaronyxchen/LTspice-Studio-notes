@@ -76,7 +76,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#chapter-5" class="md-skip">
+        <a href="#directives" class="md-skip">
           Skip to content
         </a>
       
@@ -364,6 +364,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ch05
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -380,6 +398,58 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#ac" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        .ac
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#param" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        .param
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        .step
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -432,6 +502,47 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#ac" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        .ac
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#param" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        .param
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#step" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        .step
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -447,7 +558,105 @@
 
 
 
-<h1 id="chapter-5">Chapter 5</h1>
+<h1 id="directives">Directives</h1>
+<h2 id="ac">.ac</h2>
+<ul>
+<li>
+<p>A mode of analysis that computes the AC complex node voltages as a function of frequency</p>
+</li>
+<li>
+<p>.ac <oct, dec, lin> <Nsteps> <StartFreq> <EndFreq></p>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Keyword</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>oct</td>
+<td>Number of steps per octave</td>
+</tr>
+<tr>
+<td>dec</td>
+<td>Number of steps per decade</td>
+</tr>
+<tr>
+<td>lin</td>
+<td>Number of linearly spaced steps between StartFreq and EndFreq</td>
+</tr>
+</tbody>
+</table>
+<p>.backanno </p>
+<p>annotate subcircuit pin names on port currents; automatically
+added by netlister</p>
+<p>.end </p>
+<p>end of netlist; required; added by netlister</p>
+<p>.ends </p>
+<p>end of subcircuit definition; use with .subckt</p>
+<p>.four </p>
+<p>compute fourier component</p>
+<p>.func </p>
+<p>user defined functions</p>
+<p>.global </p>
+<p>declare global nodes</p>
+<p>.ic </p>
+<p>set initial conditions</p>
+<p>.include </p>
+<p>include text from file</p>
+<p>.lib </p>
+<p>include library</p>
+<p>.loadbias<em> load a nodeset
+.loadstate</em>* load a previously solved DC solution
+.machine arbitrary state machine
+.measure evaluate user-defined electrical quantities
+.model define a SPICE model
+.net compute network parameters in .AC analysis
+.nodeset supply hints for initial DC solution
+.options set simulator options</p>
+<h2 id="param">.param</h2>
+<ul>
+<li>Used to create user-defined parameters</li>
+<li>.param [parameter name] [value]</li>
+<li>asssign components this parameter by changing thier value to {parameter name}</li>
+</ul>
+<p>.save limit the quantity of saved data
+.savebias<em> save a nodeset to file
+.savestate</em>* save comprehensive snapshot of state at time in a proprietary
+file format</p>
+<h2 id="step">.step</h2>
+<ul>
+<li>Repeats an analysis continuously while stepping either a temperature, model parameter, global parameter, or independent source.</li>
+<li>.step [<oct, dec, lin>] <item> <start> <end> <incr></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Keyword</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>oct</td>
+<td>Number of steps per octave</td>
+</tr>
+<tr>
+<td>dec</td>
+<td>Number of steps per decade</td>
+</tr>
+<tr>
+<td>lin</td>
+<td>Step size</td>
+</tr>
+</tbody>
+</table>
+<p>.subckt define a subcircuit
+.temp temperature sweeps
+.wave write selected nodes to a .WAV file</p>
 
 
 
